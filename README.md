@@ -1,16 +1,45 @@
-## Hi there 👋
+# 👋 Hi, I'm imchoffers
 
-<!--
-**imchoffers/imchoffers** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a passionate **Software Engineer** with a broad skill set and a strong focus on building high-impact solutions across web, cloud, and AI.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 Core Skills
+
+**Languages & Frameworks:**  
+JavaScript (ES6/7), TypeScript, Python, Java, C#, Rust, PHP, Ruby on Rails, .NET, HTML5, CSS3, SASS/LESS
+
+**Machine Learning & GenAI:**  
+OpenAI, Anthropic Claude, LLaMA, BERT, Hugging Face, Transformers, LangChain, RAG, Vector DBs
+
+**Frontend Technologies:**  
+React, Redux, Hooks, Angular, Vue, Material UI, Bootstrap
+
+**Backend & API Development:**  
+Node.js, Django, RESTful APIs, GraphQL, Microservices, Serverless Architectures
+
+**Cloud & Infrastructure:**  
+AWS (Connect, Lambda, API Gateway, DynamoDB, SQS, SNS, CloudFormation), GCP, Azure, Docker, Kubernetes, Terraform
+
+**DevOps & Tooling:**  
+Jenkins, NPM
+
+**Databases & Search:**  
+PostgreSQL, MongoDB, DynamoDB, Elasticsearch
+
+**Testing & QA:**  
+Jest, Cypress, Selenium, Test-Driven Development (TDD)
+
+**E-commerce & Platforms:**  
+Shopify
+
+---
+
+## 🌟 Featured Projects
+
+- [maelove.com](https://maelove.com)  
+- [reynspooner.com](https://reynspooner.com)  
+- [alen.com](https://alen.com/)  
+- [groopdealz.com](https://www.groopdealz.com/)
+
+---
