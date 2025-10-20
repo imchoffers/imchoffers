@@ -1,3 +1,7 @@
+[![GitHub Streak](https://streak-stats.demolab.com?user=imchoffers)](https://github.com/imchoffers)
+
+<img src="http://ghchart.rshah.org/imchoffers?rand" alt="hanahub's Github chart" />
+
 # 👋 Hi, I'm imchoffers
 
 I'm a passionate **Software Engineer** with a broad skill set and a strong focus on building high-impact solutions across web, cloud, and AI.
@@ -43,3 +47,4 @@ Shopify
 - [groopdealz.com](https://www.groopdealz.com/)
 
 ---
+![](https://komarev.com/ghpvc/?username=imchoffers)
